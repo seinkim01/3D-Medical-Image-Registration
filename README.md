@@ -206,31 +206,4 @@ Outputs:
   IEEE Transactions on Medical Imaging, 2019  
   DOI: https://doi.org/10.1109/TMI.2019.2897538
 
----
 
-## 🧑‍💻 Author
-
-- **Seinfinity**  
-  Former Medical Imaging R&D Intern  
-  **Samsung Medison Co., Ltd. — AI Vision Cell**  
-  Research interests:  
-  - Medical Image Registration  
-  - Computer Vision  
-  - Deep Learning for Healthcare  
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-## ⭐ Notes
-
-This repository is intended for:
-- Research reference
-- Reproducible experimentation
-- Portfolio demonstration in medical imaging & AI
-
-Feel free to fork or cite if helpful.
